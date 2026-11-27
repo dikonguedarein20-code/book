@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 450" role="img" aria-label="Couverture indisponible">
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F1F3D"/>
+      <stop offset="1" stop-color="#1F4D3A"/>
+    </linearGradient>
+  </defs>
+  <rect width="300" height="450" rx="14" fill="url(#fond)"/>
+  <rect x="24" y="24" width="252" height="402" rx="8" fill="none" stroke="#C9A227" stroke-width="2" opacity="0.7"/>
+  <g transform="translate(110,150)">
+    <path d="M0 10 Q20 0 40 12 Q60 0 80 10 L80 70 Q60 60 40 72 Q20 60 0 70 Z" fill="#F8F3E6" opacity="0.9"/>
+    <path d="M40 12 L40 72" stroke="#C9A227" stroke-width="3"/>
+  </g>
+  <text x="150" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#F8F3E6">Couverture</text>
+  <text x="150" y="328" text-anchor="middle" font-family="Georgia, serif" font-size="20" fill="#F8F3E6">indisponible</text>
+</svg>
